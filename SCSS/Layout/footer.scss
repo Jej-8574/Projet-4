@@ -6,20 +6,13 @@ footer {
   color: #ffffff;
   padding: 22px 25px;
 
-  &__logo {
-      height: 27px;
-      width: 139px;
-      filter: brightness(0) invert(1);
-  }
+  .footer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    width: 100%;
 
-  &__content {
-      display: flex;
-      width: 100%;
-      flex-direction: column;
-      gap: 7px;
-  }
-
-  a {
+    a {
       display: flex;
       gap: 11px;
       align-items: center;
@@ -28,23 +21,34 @@ footer {
       color: #ffffff;
 
       i {
-          width: 11px;
-          height: 13px;
-          font-size: 13px;
-          display: inline-block;
+        width: 11px;
+        height: 13px;
+        font-size: 13px;
+        display: inline-block;
       }
+    }
   }
 
-  @media (min-width: 1024px) {
-      flex-flow: row-reverse; 
-      padding: 30px 25px;
-      gap: 90px;
+  .footer-logo {
+    height: 27px;
+    width: 139px;
+    filter: brightness(0) invert(1);
+  }
+}
 
-      &__content {
-          flex-direction: row;
-          justify-content: flex-end;
-          align-items: flex-end;
-          gap: 15px;
-      }
+@media (min-width: 1024px) {
+  footer {
+    flex-flow: row-reverse;
+    align-items: center;
+    padding: 30px 25px;
+    gap: 90px;
+
+    .footer-content {
+      width: auto;
+      flex-direction: row;
+      justify-content: flex-end;
+      align-items: flex-end;
+      gap: 15px;
+    }
   }
 }

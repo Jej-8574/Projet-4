@@ -1,5 +1,4 @@
-@use "Layout/layout.scss";
-@use "components/components.sass";
-@use "page/main.sass";
-@use "utils.scss";
-
+@use "base/base";
+@use "Layout/layout";
+@use "components/components";
+@use "utils/utils";
